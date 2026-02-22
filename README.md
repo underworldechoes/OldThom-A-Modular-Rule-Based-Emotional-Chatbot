@@ -62,19 +62,6 @@ No external AI frameworks are used.
 
 ---
 
-## How to Run
-
-1. Clone the repository:
-
-git clone https://github.com/yourusername/OldThom-Chatbot.git  
-cd OldThom-Chatbot  
-
-2. Run the program:
-
-python main.py  
-
----
-
 ## Future Improvements
 
 - Replace eval() with secure expression parser  
@@ -85,7 +72,3 @@ python main.py
 
 ---
 
-## Author
-
-Koushik Araveti  
-Engineering Student | Robotics & Systems Enthusiast
